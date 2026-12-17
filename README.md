@@ -35,7 +35,7 @@ Processor work for one second of 128 kbps stereo MP3, counted in
 instructions (roughly DOSBox "cycles"), for the decoding alone;
 Windows and the sound driver need a little more:
 
-                            1.30         1.31
+                                   
   Normal (stereo)          63,000       22,000
   Mono                     45,000       14,000
   Half sample rate         47,000       17,000
